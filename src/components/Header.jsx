@@ -26,7 +26,7 @@ export default function Header() {
           <Link to="/tutoring" className="hover:text-[#34D399] transition-colors duration-200">Tutoring</Link>
         </nav>
 
-        {/* CTA Action Button - Stays visible clean across mobile and desktop breakpoints */}
+        {/* CTA Ac Button - Stays visible clean across mobile and desktop breakpoints */}
         <div className="flex items-center">
           <a 
             href={campWhatsappUrl}
