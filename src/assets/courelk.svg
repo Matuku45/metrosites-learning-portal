@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%">
+  <!-- Premium Dark Tech Layout Base -->
+  <rect width="1920" height="1080" fill="#060A12"/>
+  <circle cx="960" cy="540" r="600" fill="#2C423F" opacity="0.25" filter="blur(140px)"/>
+  <circle cx="100" cy="900" r="300" fill="#10B981" opacity="0.1" filter="blur(100px)"/>
+
+  <!-- Centered Header Titles representing portal path architecture -->
+  <g text-anchor="middle" font-family="sans-serif">
+    <text x="960" y="150" font-size="20" font-weight="900" fill="#34D399" letter-spacing="4">METROSITES ACADEMIC PATHWAYS</text>
+    <text x="960" y="230" font-size="55" font-weight="900" fill="#FFFFFF" letter-spacing="-1">Targeted Grade 8 – 12 Term 3 Prep</text>
+    <text x="960" y="285" font-size="22" font-weight="normal" fill="#94A3B8">Custom learning tracks formulated specifically for mid-year academic breakthroughs.</text>
+  </g>
+
+  <!-- Horizontal Timeline / Roadmap Blocks for Grade Tiers -->
+  <!-- Track 1: Grades 8 - 9 Junior Hub -->
+  <g transform="translate(150, 370)">
+    <rect width="490" height="400" rx="24" fill="#111827" stroke="#2C423F" stroke-width="2"/>
+    <rect width="490" height="12" rx="6" fill="#2C423F"/>
+    <circle cx="70" cy="80" r="28" fill="#2C423F" fill-opacity="0.6"/>
+    <text x="70" y="88" font-family="sans-serif" font-size="22" font-weight="black" fill="#34D399" text-anchor="middle">01</text>
+    <text x="125" y="88" font-family="sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">Grades 8 &amp; 9 Track</text>
+    
+    <text x="50" y="160" font-family="sans-serif" font-size="18" font-weight="bold" fill="#34D399">FOUNDATION REINFORCEMENT</text>
+    <text x="50" y="210" font-family="sans-serif" font-size="17" font-weight="normal" fill="#94A3B8" xml:space="preserve">
+      <tspan x="50" dy="0">● Core algebraic simplifications &amp; graphs</tspan>
+      <tspan x="50" dy="36">● Introduction to physics vector directions</tspan>
+      <tspan x="50" dy="36">● Building fundamental exam confidence</tspan>
+      <tspan x="50" dy="36">● Step-by-step interactive worksheet drills</tspan>
+    </text>
+    <rect x="40" y="325" width="410" height="1" fill="#2C423F"/>
+  </g>
+
+  <!-- Track 2: Grades 10 - 11 Intermediate Hub -->
+  <g transform="translate(715, 370)">
+    <rect width="490" height="400" rx="24" fill="#111827" stroke="#34D399" stroke-width="2"/>
+    <rect width="490" height="12" rx="6" fill="#34D399"/>
+    <circle cx="70" cy="80" r="28" fill="#2C423F" fill-opacity="0.6"/>
+    <text x="70" y="88" font-family="sans-serif" font-size="22" font-weight="black" fill="#34D399" text-anchor="middle">02</text>
+    <text x="125" y="88" font-family="sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">Grades 10 &amp; 11 Track</text>
+    
+    <text x="50" y="160" font-family="sans-serif" font-size="18" font-weight="bold" fill="#34D399">ADVANCED SESSIONS PIPELINE</text>
+    <text x="50" y="210" font-family="sans-serif" font-size="17" font-weight="normal" fill="#94A3B8" xml:space="preserve">
+      <tspan x="50" dy="0">● Complex Trigonometry &amp; Functions</tspan>
+      <tspan x="50" dy="36">● Newton's Laws &amp; Chemical Bonding keys</tspan>
+      <tspan x="50" dy="36">● High-velocity mathematical logic grids</tspan>
+      <tspan x="50" dy="36">● Dedicated critical question breakdowns</tspan>
+    </text>
+    <rect x="40" y="325" width="410" height="1" fill="#34D399"/>
+  </g>
+
+  <!-- Track 3: Grade 12 Matric Focus Portal -->
+  <g transform="translate(1280, 370)">
+    <rect width="490" height="400" rx="24" fill="#111827" stroke="#10B981" stroke-width="2"/>
+    <rect width="490" height="12" rx="6" fill="#10B981"/>
+    <circle cx="70" cy="80" r="28" fill="#2C423F" fill-opacity="0.6"/>
+    <text x="70" y="88" font-family="sans-serif" font-size="22" font-weight="black" fill="#10B981" text-anchor="middle">03</text>
+    <text x="125" y="88" font-family="sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">Grade 12 Matric Track</text>
+    
+    <text x="50" y="160" font-family="sans-serif" font-size="18" font-weight="bold" fill="#10B981">NATIONAL EXAM OPTIMIZATION</text>
+    <text x="50" y="210" font-family="sans-serif" font-size="17" font-weight="normal" fill="#A7F3D0" xml:space="preserve">
+      <tspan x="50" dy="0">★ Trial Exam prep &amp; past paper structures</tspan>
+      <tspan x="50" dy="36">★ Calculus, Analytical Geometry &amp; Functions</tspan>
+      <tspan x="50" dy="36">★ Organic Chemistry &amp; Work-Energy drills</tspan>
+      <tspan x="50" dy="36">★ Comprehensive high-marks strategy vault</tspan>
+    </text>
+    <rect x="40" y="325" width="410" height="1" fill="#10B981"/>
+  </g>
+
+  <!-- Unified Bottom Pricing Callout Footer Banner -->
+  <rect x="150" y="840" width="1620" height="130" rx="28" fill="#2C423F"/>
+  <text x="220" y="915" font-family="sans-serif" font-size="42" font-weight="900" fill="#FFFFFF">Total Camp Value: R850</text>
+  <text x="720" y="912" font-family="sans-serif" font-size="22" font-weight="bold" fill="#34D399">● Combined Mathematics + Physical Sciences Modules Included</text>
+  
+  <!-- Right Action Indicator -->
+  <rect x="1450" y="875" width="280" height="60" rx="30" fill="#060A12" stroke="#34D399" stroke-width="2"/>
+  <text x="1590" y="911" font-family="sans-serif" font-size="16" font-weight="black" fill="#34D399" text-anchor="middle">SECURE PORTAL SEAT NOW</text>
+</svg>

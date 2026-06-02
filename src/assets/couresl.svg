@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%">
+  <!-- Deep Space Dark Learning Platform Theme -->
+  <rect width="1920" height="1080" fill="#060A12"/>
+  <circle cx="960" cy="1000" r="700" fill="#2C423F" opacity="0.35" filter="blur(130px)"/>
+  <circle cx="1600" cy="200" r="400" fill="#10B981" opacity="0.08" filter="blur(110px)"/>
+
+  <!-- Technical Code / Equation Grid Backdrop Representation -->
+  <g font-family="monospace" font-size="15" fill="#10B981" opacity="0.12">
+    <text x="80" y="100">import { MetroSitesLMS } from "../core/platform";</text>
+    <text x="80" y="130">const classConfig = { curriculum: "CAPS", liveStream: true, holidayCamp: true };</text>
+    <text x="80" y="160">System.initializeClassroom("Mathematics", "Physical_Sciences");</text>
+  </g>
+
+  <!-- Headers -->
+  <text x="960" y="160" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="900" fill="#34D399" letter-spacing="5">METROSITES VIRTUAL CAMPUS</text>
+  <text x="960" y="245" text-anchor="middle" font-family="sans-serif" font-size="58" font-weight="900" fill="#FFFFFF" letter-spacing="-1">Seamless Digital Interactive Classrooms</text>
+  <text x="960" y="305" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="normal" fill="#94A3B8">Advanced cloud layout purpose-built for comprehensive South African Grade 8-12 syllabi.</text>
+
+  <!-- THREE MAIN CORE BENTO HUB CARDS -->
+  <!-- Module Card 1: Live Streaming Infrastructure -->
+  <g transform="translate(150, 390)">
+    <rect width="500" height="480" rx="28" fill="#111827" stroke="#2C423F" stroke-width="2"/>
+    <rect width="500" height="12" rx="6" fill="#34D399"/>
+    
+    <!-- Graphic Symbol -->
+    <circle cx="80" cy="90" r="35" fill="#2C423F" fill-opacity="0.5"/>
+    <text x="60" y="102" font-family="sans-serif" font-size="38" fill="#34D399">🖥️</text>
+    
+    <text x="50" y="190" font-family="sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">HD Interactive Streaming</text>
+    <text x="50" y="240" font-family="sans-serif" font-size="18" font-weight="normal" fill="#94A3B8" xml:space="preserve">
+      <tspan x="50" dy="0">High definition digital blackboard streams</tspan>
+      <tspan x="50" dy="32">directly onto any computer or tablet device.</tspan>
+      <tspan x="50" dy="32">No software downloads or configuration</tspan>
+      <tspan x="50" dy="32">hustles required to enter your classroom.</tspan>
+    </text>
+    
+    <rect x="50" y="390" width="400" height="48" rx="10" fill="#060A12" stroke="#2C423F" stroke-width="1"/>
+    <text x="75" y="420" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34D399">✓ Full Desktop &amp; Mobile Responsive View</text>
+  </g>
+
+  <!-- Module Card 2: Math & Physics Content Engine -->
+  <g transform="translate(710, 390)">
+    <rect width="500" height="480" rx="28" fill="#111827" stroke="#34D399" stroke-width="2"/>
+    <rect width="500" height="12" rx="6" fill="#10B981"/>
+    
+    <!-- Graphic Symbol -->
+    <circle cx="80" cy="90" r="35" fill="#2C423F" fill-opacity="0.5"/>
+    <text x="58" y="102" font-family="sans-serif" font-size="38" fill="#10B981">📐</text>
+    
+    <text x="50" y="190" font-family="sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">Dual Subject Curriculum</text>
+    <text x="50" y="240" font-family="sans-serif" font-size="18" font-weight="normal" fill="#94A3B8" xml:space="preserve">
+      <tspan x="50" dy="0">Intensive combined split tracks focused</tspan>
+      <tspan x="50" dy="32">squarely on crucial Core Mathematics</tspan>
+      <tspan x="50" dy="32">theorems alongside foundational Physical</tspan>
+      <tspan x="50" dy="32">Sciences module problem-solving keys.</tspan>
+    </text>
+    
+    <rect x="50" y="390" width="400" height="48" rx="10" fill="#060A12" stroke="#34D399" stroke-width="1"/>
+    <text x="75" y="420" font-family="sans-serif" font-size="15" font-weight="bold" fill="#10B981">✓ Complete National CAPS Syllabus Target</text>
+  </g>
+
+  <!-- Module Card 3: Cloud Vault Resource Center -->
+  <g transform="translate(1270, 390)">
+    <rect width="500" height="480" rx="28" fill="#111827" stroke="#2C423F" stroke-width="2"/>
+    <rect width="500" height="12" rx="6" fill="#475569"/>
+    
+    <!-- Graphic Symbol -->
+    <circle cx="80" cy="90" r="35" fill="#2C423F" fill-opacity="0.5"/>
+    <text x="60" y="101" font-family="sans-serif" font-size="36" fill="#FFFFFF">📁</text>
+    
+    <text x="50" y="190" font-family="sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">Resource Cloud Vault</text>
+    <text x="50" y="240" font-family="sans-serif" font-size="18" font-weight="normal" fill="#94A3B8" xml:space="preserve">
+      <tspan x="50" dy="0">Instant one-click portal distribution for</tspan>
+      <tspan x="50" dy="32">Mathematics workbook packets, step-by-step</tspan>
+      <tspan x="50" dy="32">science formula reference manuals, and</tspan>
+      <tspan x="50" dy="32">essential mock trial examination guides.</tspan>
+    </text>
+    
+    <rect x="50" y="390" width="400" height="48" rx="10" fill="#060A12" stroke="#2C423F" stroke-width="1"/>
+    <text x="75" y="420" font-family="sans-serif" font-size="15" font-weight="bold" fill="#E2E8F0">✓ Safe One-Click Direct File Downloads</text>
+  </g>
+
+  <!-- Bottom Platform Connectivity Notification Banner -->
+  <rect x="150" y="930" width="1620" height="60" rx="14" fill="#2C423F"/>
+  <text x="960" y="967" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="900" fill="#FFFFFF" letter-spacing="1.5">💻 METROSITES SECURITY LAYER ACTIVE — STUDENT ADMISSION CHANNELS OFFICIALLY RUNNING FOR HOLIDAY PERIOD</text>
+</svg>
