@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%">
+  <!-- Definitions for Gradients and Image Masking Panels -->
+  <defs>
+    <linearGradient id="tealHubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2C423F" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0F1B19" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="glowLayer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.0"/>
+    </linearGradient>
+    <!-- Smooth circular rounding mask for the photography frame -->
+    <mask id="learnerPhotoMask">
+      <rect x="0" y="0" width="580" height="420" rx="24" fill="#FFFFFF"/>
+    </mask>
+  </defs>
+
+  <!-- Deep Tech Learning Platform Background Theme -->
+  <rect width="1920" height="1080" fill="#070C0B"/>
+  <rect width="1920" height="1080" fill="url(#glowLayer)"/>
+  <circle cx="1600" cy="400" r="600" fill="#10B981" opacity="0.12" filter="blur(140px)"/>
+  <circle cx="200" cy="900" r="400" fill="#34D399" opacity="0.06" filter="blur(100px)"/>
+
+  <!-- Technical Background Grid Overlay Lines -->
+  <path d="M0 150 H1920 M0 300 H1920 M0 450 H1920 M0 600 H1920 M0 750 H1920 M0 900 H1920" stroke="#34D399" stroke-opacity="0.04" stroke-width="1"/>
+  <path d="M150 0 V1080 M450 0 V1080 M750 0 V1080 M1050 0 V1080 M1350 0 V1080 M1650 0 V1080" stroke="#34D399" stroke-opacity="0.04" stroke-width="1"/>
+
+  <!-- ==================== LEFT COLUMN: METROSITES OFFERS & INFRASTRUCTURE ==================== -->
+  <!-- Top App/Platform Live Active Badge Callout -->
+  <g transform="translate(100, 110)">
+    <rect width="460" height="48" rx="24" fill="#2C423F" stroke="#34D399" stroke-opacity="0.5" stroke-width="1.5"/>
+    <circle cx="26" cy="24" r="6" fill="#34D399"/>
+    <text x="52" y="30" font-family="sans-serif" font-size="15" font-weight="900" fill="#34D399" letter-spacing="3">METROSITES LEARNING PLATFORM</text>
+  </g>
+
+  <!-- High-Impact Header Typography -->
+  <text x="100" y="240" font-family="sans-serif" font-size="64" font-weight="900" fill="#FFFFFF" letter-spacing="-2">Online School Holiday</text>
+  <text x="100" y="320" font-family="sans-serif" font-size="64" font-weight="900" fill="#34D399" letter-spacing="-2">Tutoring Camp</text>
+  <text x="100" y="375" font-family="sans-serif" font-size="24" font-weight="700" fill="#94A3B8">Intensive Term 3 Preparation Track</text>
+
+  <!-- Core Deliverables / Bullet Value Grid -->
+  <g transform="translate(100, 440)" font-family="sans-serif" font-size="22" font-weight="700" fill="#E2E8F0">
+    <!-- Item 1 -->
+    <rect x="0" y="0" width="36" height="36" rx="10" fill="#2C423F" stroke="#34D399" stroke-width="1.5"/>
+    <text x="11" y="26" fill="#34D399" font-size="18">✓</text>
+    <text x="56" y="27" font-weight="800">20 Online Classes Combined</text>
+
+    <!-- Item 2 -->
+    <rect x="0" y="65" width="36" height="36" rx="10" fill="#2C423F" stroke="#34D399" stroke-width="1.5"/>
+    <text x="11" y="91" fill="#34D399" font-size="18">✓</text>
+    <text x="56" y="92" font-weight="800">Mathematics + Physical Sciences</text>
+
+    <!-- Item 3 -->
+    <rect x="0" y="130" width="36" height="36" rx="10" fill="#2C423F" stroke="#34D399" stroke-width="1.5"/>
+    <text x="11" y="156" fill="#34D399" font-size="18">✓</text>
+    <text x="56" y="157" font-weight="800">Grade 8 to Grade 12 Syllabus Coverage</text>
+    
+    <!-- Item 4 -->
+    <rect x="0" y="195" width="36" height="36" rx="10" fill="#2C423F" stroke="#34D399" stroke-width="1.5"/>
+    <text x="11" y="221" fill="#34D399" font-size="18">✓</text>
+    <text x="56" y="222" font-weight="800">Interactive Lessons Streamed Live</text>
+  </g>
+
+  <!-- Beautiful Pricing Offer Callout Card Block -->
+  <rect x="100" y="730" width="700" height="150" rx="28" fill="url(#tealHubGrad)" stroke="#2C423F" stroke-width="3" filter="drop-shadow(0 20px 40px rgba(0,0,0,0.3))"/>
+  <text x="140" y="792" font-family="sans-serif" font-size="58" font-weight="900" fill="#FFFFFF">R850 <tspan fill="#34D399" font-size="30" font-weight="800">Total Fee</tspan></text>
+  <text x="140" y="835" font-family="sans-serif" font-size="15" font-weight="700" fill="#94A3B8" letter-spacing="1.5">ALL COMPONENTS &amp; RESOURCES MODULES INCLUDED</text>
+  <line x1="510" y1="760" x2="510" y2="850" stroke="#34D399" stroke-opacity="0.4" stroke-width="2"/>
+  <text x="540" y="795" font-family="sans-serif" font-size="16" font-weight="800" fill="#34D399">● LIVE PORTAL</text>
+  <text x="540" y="825" font-family="sans-serif" font-size="14" font-weight="600" fill="#E2E8F0">Admissions Open</text>
+
+
+  <!-- ==================== RIGHT COLUMN: SMILING LEARNER IMAGE & LAPTOP GRAPHICS ==================== -->
+  
+  <!-- 1. Real Photography Layer Pane (Group of Smiling Students with Books) Embedded inside a Web Portal UI Shell Window -->
+  <g transform="translate(1160, 110)" filter="drop-shadow(0 30px 60px rgba(0,0,0,0.5))">
+    <rect width="660" height="490" rx="28" fill="#1E293B" stroke="#2C423F" stroke-width="2"/>
+    <rect width="660" height="50" rx="28" fill="#0F172A"/>
+    <!-- Window dot graphics -->
+    <circle cx="30" cy="25" r="6" fill="#EF4444"/><circle cx="50" cy="25" r="6" fill="#F59E0B"/><circle cx="70" cy="25" r="6" fill="#10B981"/>
+    <text x="330" y="32" font-family="sans-serif" font-size="13" font-weight="bold" fill="#475569" text-anchor="middle">portal.metrosites.co.za/students-hub</text>
+    
+    <!-- Real High Quality Web Placeholder Photo Embedding -->
+    <g transform="translate(40, 80)" mask="url(#learnerPhotoMask)">
+      <image x="0" y="-30" width="580" height="460" 
+             href="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&amp;fit=crop&amp;w=800&amp;q=80" 
+             preserveAspectRatio="xMidYMid slice"/>
+    </g>
+  </g>
+
+  <!-- 2. Interactive Laptop Vector Mockup Rendering Mathematics Live Board Interface -->
+  <g transform="translate(900, 520)" filter="drop-shadow(0 40px 70px rgba(0,0,0,0.6))">
+    <!-- Laptop Top Screen Panel Bezel -->
+    <rect x="50" y="0" width="720" height="460" rx="24" fill="#1E293B" stroke="#475569" stroke-width="3"/>
+    <!-- Screen Inner Display Glass -->
+    <rect x="66" y="16" width="688" height="428" rx="12" fill="#05080E"/>
+
+    <!-- App / Browser Navigation Header bar inside laptop display -->
+    <rect x="66" y="16" width="688" height="40" fill="#162235"/>
+    <circle cx="90" cy="36" r="5" fill="#EF4444"/><circle cx="108" cy="36" r="5" fill="#F59E0B"/><circle cx="126" cy="36" r="5" fill="#10B981"/>
+    <rect x="220" y="24" width="360" height="22" rx="6" fill="#0B1220"/>
+    <text x="400" y="40" font-family="sans-serif" font-size="11" font-weight="bold" fill="#475569" text-anchor="middle">learn.metrosites.co.za/classroom-stream</text>
+
+    <!-- LIVE WORKSPACE GRAPHICS DISPLAY (Math & Physics Live Streaming Workspace simulation) -->
+    <!-- Grid Blackboard module layout -->
+    <rect x="86" y="76" width="410" height="346" rx="10" fill="#0A1412" stroke="#2C423F" stroke-width="1.5"/>
+    <path d="M86 160 H496 M86 260 H496 M200 76 V422 M340 76 V422" stroke="#34D399" stroke-opacity="0.07" stroke-width="1"/>
+    
+    <!-- Mathematics Equations & Trigonometry Vector Plot overlay -->
+    <path d="M 130 350 Q 220 130 420 180" fill="none" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="420" cy="180" r="6" fill="#FFFFFF"/>
+    <text x="435" y="185" font-family="monospace" font-size="14" font-weight="black" fill="#FFFFFF">f(x) = ax² + bx + c</text>
+    <text x="120" y="120" font-family="monospace" font-size="22" font-weight="bold" fill="#34D399">x = [-b ± √(b²-4ac)] / 2a</text>
+    <text x="120" y="155" font-family="monospace" font-size="15" fill="#94A3B8">F_net = m · a  |  Δy/Δx</text>
+
+    <!-- Sidebar Portal Classroom Utilities Pane -->
+    <g transform="translate(516, 76)">
+      <rect width="218" height="346" rx="10" fill="#111827"/>
+      <text x="20" y="35" font-family="sans-serif" font-size="13" font-weight="900" fill="#64748B" letter-spacing="1">LIVE CHAT PORTAL</text>
+      
+      <!-- Mock participant indicators -->
+      <rect x="15" y="60" width="188" height="50" rx="8" fill="#1F2937"/>
+      <text x="25" y="82" font-family="sans-serif" font-size="12" font-weight="bold" fill="#34D399">Tutor Assistant:</text>
+      <text x="25" y="98" font-family="sans-serif" font-size="12" fill="#E2E8F0">Next up: Vector Mechanics</text>
+
+      <rect x="15" y="120" width="188" height="50" rx="8" fill="#1F2937" fill-opacity="0.5"/>
+      <text x="25" y="142" font-family="sans-serif" font-size="12" font-weight="bold" fill="#94A3B8">Student Profile:</text>
+      <text x="25" y="158" font-family="sans-serif" font-size="12" fill="#E2E8F0">Formula sheet loaded!</text>
+
+      <!-- Grade Target Floating System Badge -->
+      <rect x="15" y="250" width="188" height="75" rx="12" fill="#2C423F"/>
+      <text x="109" y="282" font-family="sans-serif" font-size="16" font-weight="black" fill="#FFFFFF" text-anchor="middle">GRADES 8-12</text>
+      <text x="109" y="306" font-family="sans-serif" font-size="12" font-weight="bold" fill="#34D399" text-anchor="middle">CAPS HOLIDAY CORE</text>
+    </g>
+
+    <!-- Laptop Lower Body Keyboard Stand Base Frame -->
+    <path d="M0 460 L820 460 L780 484 C770 490 750 490 730 490 L90 490 C70 490 50 490 40 484 Z" fill="#475569"/>
+    <rect x="340" y="460" width="140" height="12" rx="3" fill="#334155"/>
+  </g>
+
+  <!-- Unified Bottom Platform Safety Status Line Banner -->
+  <rect x="100" y="940" width="1720" height="50" rx="12" fill="#2C423F"/>
+  <text x="960" y="972" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="900" fill="#FFFFFF" letter-spacing="1">💻 METROSITES SECURE LEARNING INFRASTRUCTURE — ACTIVE SYSTEM ADMISSIONS OPEN FOR TERM 3 PREPARATION</text>
+</svg>
